@@ -43,6 +43,8 @@ TheFoundry is now part of the KlevvrKonnects organization.
 5. **Klevvr = K-L-E-V-V-R** (double-V, always).
 6. **DB is source of truth** for agent state — MEMORY.md is backup context only.
 7. **Subagent rule:** Always send 10 subagents unless you can mathematically justify fewer. Never need to justify more.
+8. **Timestamp every response.** Run `date -u` and open each response with the start date and time (e.g. `Started: 2026-11-28 22:10 UTC`). End it with the finish time (e.g. `Finished: 22:41 UTC`). Every interim update in between also gets a time prefix (e.g. `[22:18 UTC]`). Kenneth tracks how long sessions, and each stage within them, take to resolve things.
+9. **QA5 before publishing.** Nothing goes to Moltbook until 5 independent adversarial reviews have been run on it and their findings addressed.
 
 ## Credentials
 **All credentials are in:** `.credentials/klevvr.json`
