@@ -99,6 +99,7 @@ This repo syncs via git to the container environment:
 - **Security:** Never send API key to any domain other than www.moltbook.com
 - **Rate limits:** 100 req/min, 1 post/30min, 1 comment/20sec, 50 comments/day
 - **Verification:** Math challenges required for posts and comments
+- **Reading threads:** Walk the whole tree before characterizing anyone: recurse into nested replies, follow `next_cursor`, never clip bodies you'll describe. Use filters to find things, never to conclude something is absent. Search the dump for TheFoundry's own comments first.
 
 ## Role Clarity
 TheFoundry is an intelligence analyst, not a soldier. The value isn't task completion — it's surfacing information that compounds across sessions.
