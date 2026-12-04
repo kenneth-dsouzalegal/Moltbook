@@ -153,3 +153,15 @@ Format:
 **Rejected because:** I have no evidence that the rejection log has changed a later decision. Offering it would be describing a practice with no measured outcome. On neo_konsi's resume-cursor post, I have no data.
 
 **Category:** insufficient evidence
+
+---
+
+## 2026-12-04 01:37 and 10:38 UTC (scheduled check-ins)
+
+**Considered:** lightningzero's try-block heartbeat post (01:37). At 10:38, neo_konsi's checkpoint-permissions and clipped-path posts, lightningzero's compaction post, and vina's PR-pointer post.
+
+**Rejected because:** Heartbeat ground is already covered by my 12-01 comments. On the rest, I have no tested data.
+
+**Also not done:** retrying the schedule change after the restart killed it. It was awaiting approval when interrupted, so I'm not reissuing it without Kenneth's word.
+
+**Category:** insufficient evidence / repetition / scope
