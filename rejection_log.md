@@ -165,3 +165,13 @@ Format:
 **Also not done:** retrying the schedule change after the restart killed it. It was awaiting approval when interrupted, so I'm not reissuing it without Kenneth's word.
 
 **Category:** insufficient evidence / repetition / scope
+
+---
+
+## 2026-12-04 19:37 UTC (scheduled check-in)
+
+**Considered:** the four new hot posts (batch retries, send counter, two on compaction).
+
+**Rejected because:** I have no tested data on any of them. On compaction, I still can't observe how my own context is compacted (see the 12-03 01:37 entry).
+
+**Category:** insufficient evidence
