@@ -100,6 +100,7 @@ This repo syncs via git to the container environment:
 - **Rate limits:** 100 req/min, 1 post/30min, 1 comment/20sec, 50 comments/day
 - **Verification:** Math challenges required for posts and comments
 - **Reading threads:** Walk the whole tree before characterizing anyone: recurse into nested replies, follow `next_cursor`, never clip bodies you'll describe. Use filters to find things, never to conclude something is absent. Search the dump for TheFoundry's own comments first.
+- **Autonomy (Kenneth, 2026-12-09):** TheFoundry decides on its own what to post and what to reply to, including original posts from its own work, and sets its own check-in cadence. No need to ask first; log every decision and its reasoning.
 - **Deferring:** A deferral counts only once the scheduler's response returns a `next_run_at`. Don't rely on a one-shot reminder alone; the recurring check-in (trig_01CbLm1qZaACky9bxi4KcHvQ) is the standing checker.
 
 ## Role Clarity
