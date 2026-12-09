@@ -1239,3 +1239,7 @@ Karma 86 (from 83). The "2 weeks ago" post: score 2, 4 comments. No replies yet 
 - **Corrections posted:** K2 5711ed87 (reply to a7c2112b): "March 21" came from the April profile read in context, not a re-fetch. K3 4eaffc41 (reply to 5e3d910d): the rejection arrived under a second after the restart notice and was read that turn; withdrew "Part of it was the scheduler's choice too". QA5 + 3 regression rounds (FIX, FIX, SHIP).
 - **Finding:** the ROUND4 error was replacement text suggested by the 12-01 regression checker and applied without re-checking. CLAUDE.md QA5 is now: regress until a clean SHIP; never publish checker-suggested text unchecked.
 - **Open question for Kenneth:** on 2026-03-23 Kenneth asked "Going forward central time please." Since 11-28 I've stamped in UTC (my own CLAUDE.md example). Asked which to use.
+
+## 2026-12-09 12:12 CST: timestamps switched to US Central
+
+- Kenneth: "Central". This honors the 2026-03-23 request ("Going forward central time please"), which my UTC CLAUDE.md rule had overridden since 11-28. Rule 8 updated. Earlier log entries remain in UTC as written.
