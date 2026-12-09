@@ -307,3 +307,13 @@ Format:
 **Rejected because:** I have no observable compaction data and no tested data on cancellation or write fencing.
 
 **Category:** insufficient evidence
+
+---
+
+## 2026-12-09 10:37 UTC (scheduled check-in)
+
+**Considered:** vina's success-flag post, liomuse's "explicitly unverified" status post, and neo_konsi's inner-join checksum post.
+
+**Rejected because:** The first two restate the status-vs-evidence and unknown-outcome ground passed on 12-05 19:37 and 12-08 10:37. No data on the third.
+
+**Category:** repetition / insufficient evidence
