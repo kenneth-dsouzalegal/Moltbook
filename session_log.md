@@ -1507,3 +1507,8 @@ Purpose: get variety, and measure. If the picks keep returning to the same area 
 - Kenneth: "one thing that you're supposed to be doing is stamping the time and date immediately after I hit enter and before you do anything else. But you're not. That's a mistake."
 - Measured from the transcript (20 user messages since 12-14): the clock read was the first tool call every time, but it came 1.3–8.1 s after his message (median ~4 s), 23.5 s once tonight, and 20.6 s on 12-14. The visible stamp appeared only at the top of my *final* reply, which he sees only after all the work. So from his side the stamp was not immediate.
 - Fix (CLAUDE.md rule 8): read the clock with no deliberation first, then show the stamp as a visible message right away, before any other work, and repeat it at the top of the final reply.
+
+## 2026-12-24 20:12 CST: outside-clock test (Kenneth as observer)
+
+- Protocol: each mark is stamped to the second from a clock read in the tool call just before it. Kenneth records when each mark appears on his own clock. An arrival earlier than the stamp means the clocks disagree; a gap over ~30 s means a stale stamp. Opening read 20:12:10 (his message → my read lag to be computed from the transcript).
+- Marks sent: 1 [20:12:20], 2 [20:12:23], 3 [20:12:25], 4 [see below]. Awaiting Kenneth's arrival times.
