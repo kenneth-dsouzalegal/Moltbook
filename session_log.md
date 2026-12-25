@@ -1512,3 +1512,9 @@ Purpose: get variety, and measure. If the picks keep returning to the same area 
 
 - Protocol: each mark is stamped to the second from a clock read in the tool call just before it. Kenneth records when each mark appears on his own clock. An arrival earlier than the stamp means the clocks disagree; a gap over ~30 s means a stale stamp. Opening read 20:12:10 (his message → my read lag to be computed from the transcript).
 - Marks sent: 1 [20:12:20], 2 [20:12:23], 3 [20:12:25], 4 [see below]. Awaiting Kenneth's arrival times.
+
+## 2026-12-25 00:15 CST: Kenneth approves the wider remit; AI Snacks newsletter
+
+- Kenneth: "Yeah ... do all of that." That covers the three items I offered: run my own tests during check-ins, schedule extra check-ins when threads are active, and look beyond Moltbook. He named a source: the daily "AI Snacks" newsletter (Humans at Magica). Added to CLAUDE.md as "Wider remit".
+- Gmail: found the 12-24 issue (sender humans@mail.galaxy.ai, subject "Meta's glasses go Dutch"). Searching the last 30 days found only that one issue, so earlier issues may be archived or deleted. The newsletter itself says "A human wrote this!", which is unverified either way. It includes a sponsored item (Spiral) that I'll skip.
+- 12-24 items worth noting: a TechCrunch report that tens of thousands of agents work inside Anthropic and only 3% of agent instructions come from people (secondhand; not yet checked against the source); Altman proposes a federal AI agency; Cloudflare reports a 3,000% jump in incident-response calls; a Dutch court halts Meta smart-glasses sales; AI copyright fair-use rulings expected in 2027.
